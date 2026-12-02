@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Afrikay Travel | UK to Africa Travel Guide</title>
+  <meta name="description" content="Afrikay Travel helps travellers from the UK plan trips to Africa with useful travel guides, tips and travel essentials.">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #222;
+      background: #f8f7f3;
+    }
+
+    header {
+      background: #123c2d;
+      color: white;
+      padding: 20px;
+    }
+
+    nav {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+    }
+
+    .hero {
+      background: #e8efe8;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      color: #123c2d;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 18px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 14px 24px;
+      background: #d89b35;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    .section h2 {
+      text-align: center;
+      color: #123c2d;
+      margin-bottom: 35px;
+      font-size: 30px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    }
+
+    .card h3 {
+      color: #123c2d;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #123c2d;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    footer a {
+      color: white;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav a {
+        margin: 0 8px;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <div class="logo">Afrikay Travel</div>
+
+    <div>
+      <a href="index.html">Home</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#guides">Travel Guides</a>
+      <a href="#essentials">Essentials</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Travel from the UK to Africa with confidence</h1>
+
+  <p>
+    Helpful travel guides, tips and useful resources to help you plan your African adventure.
+  </p>
+
+  <a class="button" href="#destinations">Explore Africa</a>
+</section>
+
+<section class="section" id="destinations">
+  <h2>Popular Destinations</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>🇬🇭 Ghana</h3>
+      <p>Discover travel tips, places to visit and useful information for your Ghana trip.</p>
+    </div>
+
+    <div class="card">
+      <h3>🇳🇬 Nigeria</h3>
+      <p>Explore Nigeria with practical travel information and planning tips.</p>
+    </div>
+
+    <div class="card">
+      <h3>🇰🇪 Kenya</h3>
+      <p>Get ready for an unforgettable Kenyan adventure.</p>
+    </div>
+
+    <div class="card">
+      <h3>🇿🇦 South Africa</h3>
+      <p>Find useful ideas and resources for your South African journey.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="guides">
+  <h2>Travel Guides</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Best eSIMs for Africa</h3>
+      <p>Learn how to stay connected when travelling from the UK to Africa.</p>
+      <a class="button" href="esim-guide.html">Read Guide</a>
+    </div>
+
+    <div class="card">
+      <h3>Planning Your Trip</h3>
+      <p>Simple tips to help you prepare for your African adventure.</p>
+    </div>
+
+    <div class="card">
+      <h3>Travel Money</h3>
+      <p>Useful information about managing your money while travelling.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="essentials">
+  <h2>Travel Essentials</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Flights</h3>
+      <p>Compare flight options and find useful travel resources.</p>
+    </div>
+
+    <div class="card">
+      <h3>Hotels</h3>
+      <p>Find accommodation for your African adventure.</p>
+    </div>
+
+    <div class="card">
+      <h3>Travel Insurance</h3>
+      <p>Learn why travel insurance is an important part of your trip planning.</p>
+    </div>
+
+    <div class="card">
+      <h3>eSIMs</h3>
+      <p>Stay connected while travelling across Africa.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>About Afrikay Travel</h2>
+
+  <p style="max-width:800px; margin:auto; text-align:center;">
+    Afrikay Travel is your friendly guide for travelling from the UK to Africa.
+    Our goal is to make travel planning easier by bringing useful information,
+    travel guides and helpful resources together in one place.
+  </p>
+</section>
+
+<footer>
+  <p>&copy; 2026 Afrikay Travel. All rights reserved.</p>
+
+  <p style="margin-top:10px;">
+    <a href="affiliate-disclosure.html">Affiliate Disclosure</a>
+  </p>
+</footer>
+
+</body>
+</html>
+You're right — you were waiting for me. Sorry about that. ❤️
+Since you've already typed index.html and the keyboard is open, let's put the actual homepage code in.
+Copy everything inside this box and paste it into the large GitHub box:
+HTML
