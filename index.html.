@@ -1,0 +1,120 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Afrikay Travel</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: #f8f7f3;
+}
+header {
+  background: #123c2d;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+.hero {
+  background: #e8efe8;
+  padding: 70px 20px;
+  text-align: center;
+}
+h1, h2, h3 {
+  color: #123c2d;
+}
+.hero h1 {
+  font-size: 36px;
+}
+section {
+  padding: 35px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 22px;
+  border-radius: 10px;
+}
+footer {
+  background: #123c2d;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+footer a {
+  color: white;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h2 style="color:white">AFRIKAY TRAVEL</h2>
+<p>Your trusted guide to travelling from the UK to Africa</p>
+</header>
+
+<div class="hero">
+<h1>Discover Africa with Confidence</h1>
+<p>Plan your journey from the UK to Africa with helpful travel guides, tips and resources.</p>
+</div>
+
+<section>
+<h2>Explore Africa</h2>
+<div class="cards">
+<div class="card">
+<h3>🇬🇭 Ghana</h3>
+<p>Discover Ghana and plan your next visit.</p>
+</div>
+<div class="card">
+<h3>🇳🇬 Nigeria</h3>
+<p>Explore Nigeria with useful travel tips.</p>
+</div>
+<div class="card">
+<h3>🇰🇪 Kenya</h3>
+<p>Get ready for your Kenyan adventure.</p>
+</div>
+<div class="card">
+<h3>🇿🇦 South Africa</h3>
+<p>Find ideas for your South African trip.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Travel Guides</h2>
+<div class="cards">
+<div class="card">
+<h3>Flights</h3>
+<p>Find helpful flight planning information.</p>
+</div>
+<div class="card">
+<h3>Hotels</h3>
+<p>Discover accommodation options.</p>
+</div>
+<div class="card">
+<h3>Travel Essentials</h3>
+<p>Learn about eSIMs, insurance and travel money.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>About Afrikay Travel</h2>
+<p>We help travellers from the UK discover Africa through useful information, travel advice and resources. Our mission is to make your journey easier.</p>
+</section>
+
+<footer>
+<p>© 2026 Afrikay Travel Ltd</p>
+<p>Travel with confidence. Discover Africa.</p>
+</footer>
+
+</body>
+</html>
